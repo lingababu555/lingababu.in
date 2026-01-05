@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="DNS-prefetch" href="//fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <title>Lingababu Guggilapu - Senior Automation Engineer</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+        media="print" onload="this.media='all'" />
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet"
+            type="text/css" />
+    </noscript>
+
+    <style>
+        /* @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"); */
+
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            font-family: "Poppins", sans-serif;
+            background-color: #ffffff;
+            color: #333333;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .avatar {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background-color: #f0f0f0;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3em;
+            color: #666666;
+        }
+
+        .header-content {
+            text-align: center;
+            z-index: 2;
+        }
+
+        h1 {
+            font-size: 4em;
+            color: #000000;
+            margin: 0;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease forwards 0.5s;
+        }
+
+        .subtitle {
+            font-size: 1.5em;
+            color: #666666;
+            margin-top: 10px;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease forwards 0.7s;
+        }
+
+        .background-text {
+            position: absolute;
+            font-size: 20vw;
+            color: rgba(0, 0, 0, 0.03);
+            white-space: nowrap;
+            pointer-events: none;
+        }
+
+        section {
+            padding: 100px 0;
+            position: relative;
+        }
+
+        h2 {
+            font-size: 2.5em;
+            color: #000000;
+            margin-bottom: 30px;
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #333333;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .skill {
+            background-color: #f0f0f0;
+            color: #333333;
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .skill:hover {
+            background-color: #e0e0e0;
+            transform: translateY(-3px);
+        }
+
+        .experience-item {
+            margin-bottom: 30px;
+        }
+
+        .experience-item h3 {
+            margin-bottom: 10px;
+            color: #000000;
+        }
+
+        .experience-item .date {
+            font-style: italic;
+            color: #666666;
+            margin-bottom: 10px;
+        }
+
+        .social-links {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .social-links a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background-color: #f0f0f0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background-color: #e0e0e0;
+            transform: translateY(-3px);
+        }
+
+        .social-links svg {
+            width: 20px;
+            height: 20px;
+            fill: #333333;
+        }
+
+        footer {
+            background-color: #f0f0f0;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            20%,
+            50%,
+            80%,
+            100% {
+                transform: translateY(0) translateX(-50%);
+            }
+
+            40% {
+                transform: translateY(-30px) translateX(-50%);
+            }
+
+            60% {
+                transform: translateY(-15px) translateX(-50%);
+            }
+        }
+
+        .scroll-indicator svg {
+            width: 30px;
+            height: 30px;
+            fill: #333333;
+        }
+
+        .talks-timeline {
+            position: relative;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .talks-timeline::after {
+            content: "";
+            position: absolute;
+            width: 6px;
+            background-color: #f0f0f0;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -3px;
+        }
+
+        .talk-card {
+            padding-top: 10px;
+            padding-bottom: 10px;
+            position: relative;
+            background-color: inherit;
+            width: calc(50% - 40px);
+        }
+
+        .talk-card::after {
+            content: "";
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            background-color: white;
+            border: 4px solid #e0e0e0;
+            top: 15px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .left {
+            left: 0;
+            padding-right: 40px;
+        }
+
+        .right {
+            left: 50%;
+            padding-left: 40px;
+        }
+
+        .left::after {
+            right: -16px;
+        }
+
+        .right::after {
+            left: -16px;
+        }
+
+        .left::before {
+            content: " ";
+            height: 0;
+            position: absolute;
+            top: 22px;
+            width: 0;
+            z-index: 1;
+            right: 30px;
+            border: medium solid #f0f0f0;
+            border-width: 10px 0 10px 10px;
+            border-color: transparent transparent transparent #f0f0f0;
+        }
+
+        .right::before {
+            content: " ";
+            height: 0;
+            position: absolute;
+            top: 22px;
+            width: 0;
+            z-index: 1;
+            left: 30px;
+            border: medium solid #f0f0f0;
+            border-width: 10px 10px 10px 0;
+            border-color: transparent #f0f0f0 transparent transparent;
+        }
+
+        .talk-content {
+            padding: 20px 30px;
+            background-color: #f0f0f0;
+            position: relative;
+            border-radius: 6px;
+        }
+
+        .talk-content h3 {
+            margin-top: 0;
+            color: #333;
+            font-size: 1.2em;
+        }
+
+        .talk-content {
+            padding: 20px 30px;
+            background-color: #f0f0f0;
+            position: relative;
+            border-radius: 6px;
+        }
+
+        .talk-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .talk-links {
+            display: flex;
+            gap: 10px;
+        }
+
+        .talk-links a {
+            display: inline-block;
+            color: #333;
+            text-decoration: none;
+        }
+
+        .talk-links a:hover {
+            color: #000;
+        }
+
+        .talk-links svg {
+            width: 20px;
+            height: 20px;
+            vertical-align: middle;
+        }
+
+        .talk-content .date {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        @media screen and (max-width: 600px) {
+            .talks-timeline::after {
+                left: 31px;
+            }
+
+            .talk-card {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+
+            .talk-card::before {
+                left: 60px;
+                border: medium solid #f0f0f0;
+                border-width: 10px 10px 10px 0;
+                border-color: transparent #f0f0f0 transparent transparent;
+            }
+
+            .left::after,
+            .right::after {
+                left: 15px;
+            }
+
+            .right {
+                left: 0%;
+            }
+        }
+
+        .opensource-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .opensource-card {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 20px;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .opensource-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .opensource-icon {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .opensource-card h3 {
+            margin: 0 0 10px 0;
+            color: #000;
+        }
+
+        .opensource-card p {
+            flex-grow: 1;
+            margin: 0 0 15px 0;
+        }
+
+        .opensource-link {
+            display: inline-block;
+            padding: 8px 15px;
+            background-color: #f0f0f0;
+            color: #333;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .opensource-link:hover {
+            background-color: #e0e0e0;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            width: 100%;
+        }
+
+        .project-card {
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+            color: #000000;
+            font-size: 1.2em;
+        }
+
+        .project-card p {
+            flex-grow: 1;
+            margin-bottom: 15px;
+        }
+
+        .project-link {
+            display: inline-block;
+            padding: 8px 15px;
+            background-color: #e0e0e0;
+            color: #333;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            text-align: center;
+        }
+
+        .project-link:hover {
+            background-color: #d0d0d0;
+        }
+
+        @media (max-width: 600px) {
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="background-text">GENERALIST</div>
+        <img src="ak.webp" alt="Lingababu Guggilapu" class="avatar" />
+        <div class="header-content">
+            <h1>Lingababu Guggilapu</h1>
+            <div class="subtitle">Senior Automation Engineer</div>
+            <div class="social-links">
+                <a href="https://github.com/lingababu555" target="_blank" rel="noopener noreferrer"
+                    title="Github Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path
+                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/lingababu-guggilapu-2a9055202/" target="_blank" rel="noopener noreferrer"
+                    title="LinkedIn Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path
+                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
+            </svg>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="about">
+            <h2>About Me</h2>
+            <p>
+            With 4+ years of experience in QA automation, firmware validation, and cloud-native DevOps, I’m a full-stack SDET who thrives on designing robust, scalable, and secure testing solutions. My journey across diverse projects has fueled a passion for building reliable software while optimizing processes through automation and Gen-AI–driven validation.
+            </p>
+            <p>
+            I focus on pragmatic engineering practices that deliver long-term value, rather than quick fixes for short-term deadlines. Mentorship and collaboration are core to my approach — I actively guide peers in automation frameworks, CI/CD pipelines, and testing strategies, while embracing continuous learning and feedback.
+            </p>
+            <p>
+            Beyond technology, my curiosity drives me to explore emerging tools, experiment with AI innovations, optimize cloud infrastructures, and tackle creative personal projects, combining technical rigor with hands-on problem-solving.
+            </p>
+            <h3>Skills</h3>
+            <div class="skills-section">
+                <h3>Automation & Testing</h3>
+                <div class="skill">Selenium</div>
+                <div class="skill">Playwright</div>
+                <div class="skill">Cypress</div>
+                <div class="skill">Appium</div>
+                <div class="skill">PyTest</div>
+                <div class="skill">Robot Framework</div>
+                <div class="skill">Katalon</div>
+                <div class="skill">Postman / Rest Assured</div>
+                <div class="skill">Gen-AI–assisted Testing</div>
+                <div class="skill">LLM-based Validation</div>
+                <div class="skill">API & Contract Testing</div>
+                <div class="skill">BDD / TDD / Data-Driven Frameworks</div>
+
+                <h3>Programming & Scripting</h3>
+                <div class="skill">Python</div>
+                <div class="skill">JavaScript / TypeScript</div>
+                <div class="skill">Shell Scripting</div>
+                <div class="skill">Java</div>
+                <div class="skill">Go</div>
+                <div class="skill">SQL (MySQL, Oracle, Redshift, Athena, Glue, BigQuery)</div>
+
+                <h3>Big Data & Distributed Systems</h3>
+                <div class="skill">Big Data</div>
+                <div class="skill">Hadoop (YARN & HDFS)</div>
+                <div class="skill">HBase</div>
+                <div class="skill">Spark</div>
+
+                <h3>Cloud, DevOps & CI/CD</h3>
+                <div class="skill">AWS (EC2, S3, Lambda)</div>
+                <div class="skill">Azure</div>
+                <div class="skill">Docker</div>
+                <div class="skill">Kubernetes</div>
+                <div class="skill">Terraform</div>
+                <div class="skill">Jenkins</div>
+                <div class="skill">GitHub Actions / GitLab CI/CD / Azure DevOps</div>
+                <div class="skill">VMware</div>
+                <div class="skill">Basic Linux Administration</div>
+            </div>
+        </section>
+
+        <section class="experience">
+            <h2>Experience</h2>
+            <div class="experience-item">
+                <h3>Firmware Validation Engineer</h3>
+                <div class="date">UST Global - May 2024 - Present</div>
+                <p>
+                    Specializing in firmware validation for Out-of-Band (OOB) systems, power management, and secure firmware updates. Designed and executed automated frameworks using Python, PyTest, and Robot Framework for regression, functional, and system-level testing.
+                </p>
+                <ul>
+                    <li>Validated server firmware, BMC functionality, thermal sensors, and platform boot flows to ensure reliability across multi-platform environments.</li>
+                    <li>Integrated test automation pipelines with Azure DevOps and Jenkins for continuous testing and faster release cycles.</li>
+                    <li>Implemented GitHub Actions workflows, custom Python utilities for log parsing, and predictive defect analysis using AI/ML techniques.</li>
+                    <li>Executed scalability, performance, and stress tests using Docker and Kubernetes environments.</li>
+                </ul>
+                <p>
+                    Environment: Python, Firmware Validation, Azure DevOps, Kubernetes, Docker, Pytest, Linux, MobiXtrem, Visual studio, Unit 
+                    testing, Regression testing, Jenkins, GitHub Actions, VM Ware, Networking, C, Agile, C++, TCP/IP, Open API, Automated Testing. 
+                </p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Technical Consultant</h3>
+                <div class="date">Perficient India - July 2023 - April 2024</div>
+                <p>
+                    Developed Python automation scripts and frameworks for web and API applications, improving regression coverage, reducing manual effort, and streamlining ETL workflows.
+                </p>
+                <ul>
+                    <li>Built scalable Python-based automation frameworks from scratch, reducing manual effort by 40% and improving maintainability.</li>
+                    <li>Designed API automation suites using PyTest, Rest Assured, and Robot Framework, increasing coverage by 45%.</li>
+                    <li>Containerized automation environments with Docker and integrated pipelines into Azure DevOps for seamless CI/CD testing.</li>
+                    <li>Developed dashboards for ETL validation using Tableau, Power BI, QuickSight, integrating data from S3, Redshift, Athena, and Glue.</li>
+                </ul>
+                <p>
+                    Environment: Selenium Web Driver, Pytest, Python, Azure DevOps, Kubernetes, Docker, Linux, MobiXtrem, Visual studio, Unit 
+                    testing, Regression testing, Jenkins, GitHub Actions, Terraform, Selenium Grid, Selenium WebDriver, Eclipse, Cucumber, REST 
+                    APIs, Web Application, , JMeter, Test Driven Development (TDD), Docker-Compose.
+                </p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Senior Software Engineer</h3>
+                <div class="date">Mphasis Limited - Dec 2021 - Mar 2023</div>
+                <p>
+                    Led automation and backend validation efforts for database and data migration projects. Developed Python scripts, SQL validations, and CI/CD pipelines for reliable product delivery.
+                </p>
+                <ul>
+                    <li>Automated backend validations using SQL, Python, and shell scripting for MySQL, MS SQL Server, Athena, and Redshift.</li>
+                    <li>Implemented CI/CD pipeline automation with Jenkins, Bamboo, and GitHub for seamless deployment.</li>
+                    <li>Applied statistical models and machine learning techniques for data validation and predictive defect analysis.</li>
+                    <li>Ensured secure, scalable, and high-quality application delivery across Linux and Windows environments.</li>
+                </ul>
+                <p>
+                    Environment: Python, Flask, SQL (MySQL), Shell Scripting, Dockers, Kubernetes, AWS, Azure DevOps, Git, Jenkins, Linux, Power BI, 
+                    Quick Sight, S3, Redshift
+                </p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Software Engineer</h3>
+                <div class="date">Capgemini - July 2021 - Nov 2021</div>
+                <p>
+                    Worked on automation, ETL, and backend validation for financial and payroll applications. Focused on SQL, Python, shell scripting, and CI/CD integration for recurring workflows.
+                </p>
+                <ul>
+                    <li>Automated daily production health checks and SQL validations, reducing manual effort and errors.</li>
+                    <li>Authored technical design and business specification documents for knowledge transfer.</li>
+                    <li>Implemented cron jobs and shell scripts for scheduled automated tasks on Linux servers.</li>
+                    <li>Performed functional, regression, and performance testing for web and API systems.</li>
+                </ul>
+                <p>
+                    Environment: Python, Flask, Selenium, SQL (MySQL), Shell Scripting, Docker, Kubernetes, AWS, Azure DevOps, Git, Jenkins, Linux.
+                </p>
+            </div>
+
+        <section class="projects">
+            <h2>Notable Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Firmware Validation Automation</h3>
+                    <p>
+                        Developed end-to-end automated test frameworks for server and storage firmware using Python, PyTest, and Robot Framework. Reduced regression cycle times by 30% and improved defect detection rates.
+                    </p>
+                </div>
+                <div class="project-card">
+                    <h3>API & Backend Test Automation</h3>
+                    <p>
+                        Built comprehensive API and backend test suites using PyTest, Rest Assured, and Robot Framework. Validated Redfish and internal REST APIs, minimizing post-release defects and improving platform reliability.
+                    </p>
+                </div>
+                <div class="project-card">
+                    <h3>CI/CD Pipeline Integration</h3>
+                    <p>
+                        Designed and implemented automated test pipelines integrated with Azure DevOps, Jenkins, and GitHub Actions, enabling continuous testing, predictive defect analysis using AI/ML, and faster release cycles.
+                    </p>
+                </div>
+                <div class="project-card">
+                    <h3>Cloud & Containerized Testing</h3>
+                    <p>
+                        Executed scalability, performance, and stress testing in AWS and Azure environments using Docker and Kubernetes. Developed reusable Python utilities for log parsing, test data generation, and defect tracking.
+                    </p>
+                </div>
+                <div class="project-card">
+                    <h3>ETL & Data Validation Automation</h3>
+                    <p>
+                        Automated ETL processes, database validations, and data migration pipelines using Python, SQL, and Shell scripting. Ensured data integrity across MySQL, Redshift, Athena, and BigQuery in multi-environment setups.
+                    </p>
+                </div>
+                <div class="project-card">
+                    <h3>Hybrid Web UI Automation Frameworks</h3>
+                    <p>
+                        Developed hybrid automation frameworks for web applications using Selenium, Playwright, Cypress, and Robot Framework. Integrated with CI/CD pipelines for continuous regression and smoke testing.
+                    </p>
+                </div>
+                <div class="project-card">
+                    <h3>Predictive Defect Analysis</h3>
+                    <p>
+                        Leveraged AI/ML techniques and Gen-AI-assisted testing for early bug detection and test optimization, reducing redundant test executions by 30% and accelerating overall QA cycles.
+                    </p>
+                </div>
+                <div class="project-card">
+                    <h3>Infrastructure Automation & IaC</h3>
+                    <p>
+                        Automated cloud and on-prem infrastructure using Terraform, Docker, Kubernetes, and Azure/AWS services. Streamlined deployment, scaling, and monitoring of complex test and production environments.
+                    </p>
+                </div>
+            </div>
+            </section>
+
+
+        <section class="education">
+            <h2>Education</h2>
+            <div class="experience-item">
+                <h3>Chemical Sciences</h3>
+                <div class="date">
+                    Andhra University, Vishakhapatnam, India
+                </div>
+                <p>GPA: 7.99/10.0</p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>
+            Built in collaboration between Man and Machine. <br />👨🏻‍💼 + 🤖 =
+            🎉
+        </p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $(".scroll-indicator").click(function () {
+                $("html, body").animate(
+                    {
+                        scrollTop: $(".about").offset().top,
+                    },
+                    800,
+                );
+            });
+
+            $(window).scroll(function () {
+                let scroll = $(window).scrollTop();
+                $(".background-text").css({
+                    transform: "translateX(" + -scroll / 10 + "%)",
+                });
+            });
+
+            $(".skill").each(function (i) {
+                $(this).css(
+                    "animation",
+                    `fadeInUp 0.5s ease forwards ${0.1 + i * 0.1}s`,
+                );
+            });
+        });
+    </script>
+    <!-- 100% privacy-first analytics -->
+    <script async defer src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+    <noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif" alt=""
+            referrerpolicy="no-referrer-when-downgrade" /></noscript>
+</body>
+
+</html>
